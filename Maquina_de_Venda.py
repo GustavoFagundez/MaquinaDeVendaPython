@@ -3,7 +3,7 @@ import math #para arredondar
 # PRODUTOS [ID, Nome, Preço, Estoque]
 produtos = [
     [1, "Coca-cola", 3.75, 2], # Produto 1: ID, Nome, Preço, Quantidade em estoque.
-    [2, "Pepsi", 3.67, 5],     # Produto 2.
+    [2, "Pepsi", 4.70, 5],     # Produto 2.
     [3, "Monster", 9.96, 1],   # Produto 3.
     [4, "Café", 1.25, 100],    # Produto 4.
     [5, "Redbull", 13.99, 2],  # Produto 5.
